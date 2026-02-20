@@ -1,0 +1,40 @@
+<% layout('./layouts/boilerplate') -%>
+
+<style>
+  .login-container {
+    width: 90%;
+    max-width: 500px; /* Optional: limits max width on large screens */
+  }
+
+  .login-btn {
+    width: 75%; /* 70–80% of the input box */
+    margin: 0 auto; /* centers the button */
+  }
+</style>
+
+<div class="d-flex justify-content-center mt-5">
+  <div class="login-container">
+    <h2 class="text-center mb-4">Login on Nestera</h2>
+
+    <form method="post" action="/login" novalidate class="needs-validation">
+      <div class="form-floating mb-3">
+        <input type="text" name="username" class="form-control" id="floatingInput" placeholder="Username" required>
+        <label for="floatingInput">Username</label>
+      </div>
+
+      <div class="form-floating mb-4">
+        <input type="password" name="password" class="form-control" id="floatingPassword" placeholder="Password" required>
+        <label for="floatingPassword">Password</label>
+      </div>
+
+      <div class="d-grid mb-3">
+        <button class="btn btn-outline-danger login-btn">Login</button>
+      </div>
+    </form>
+
+    <div class="text-center">
+      <span>Don't have an account?</span>
+      <a class="btn btn-outline-danger btn-sm ms-2" href="/signup">Signup</a>
+    </div>
+  </div>
+</div>
